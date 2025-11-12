@@ -14,7 +14,7 @@ A backend REST API for managing a digital bookstore, built as part of my journey
 -  **Environment Variables** — Manage secrets and environment config via `dotenv`.
 -  **Database Integration** — MongoDB connection via `mongoose`.
 -  **Hot Reloading** — Development-friendly workflow powered by `nodemon`.
--  **Modular Architecture** — Organized folder structure with routes, controllers, and models.
+-  **Modular Architecture** — Organized folder structure with routes, controllers, models, etc.
 
 ---
 
